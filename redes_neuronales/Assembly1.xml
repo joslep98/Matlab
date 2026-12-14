@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SimscapeMultibodyImportXML xmlns="urn:mathworks:SimscapeMultibody:import"
+                            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                            version="2.0">
+   <Created by="José León" from="Onshape" on="07/19/22||00:40:39"
+            using="Simscape Multibody Exporter"/>
+   <ModelUnits length="centimeter" mass="kilogram"/>
+   <DataUnits length="meter" mass="kilogram"/>
+   <RootAssembly name="Assembly 1" uid="7991049d7a907663f96f4c00"
+                 version="w-38702b0febd591fb9f10c978">
+      <InstanceTree>
+         <Instance entityUid="J/D*:*49a6188af2674bdff2924e87" name="Part 12 &lt;1&gt;"
+                   uid="MRLoRgQRFlXi0ULOr">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JHH*:*49a6188af2674bdff2924e87" name="Part 2 &lt;1&gt;"
+                   uid="MZpnu/CrOL6+iFPzF">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JKD*:*49a6188af2674bdff2924e87" name="Part 3 &lt;1&gt;"
+                   uid="MvQCY0+xpiSDKSL+h">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JgD*:*49a6188af2674bdff2924e87" name="Part 9 &lt;1&gt;"
+                   uid="MaBeHDDPdUe1lYC04">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JOD*:*49a6188af2674bdff2924e87" name="Part 5 &lt;1&gt;"
+                   uid="M89yt3vfPeSk3ID2o">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JYD*:*49a6188af2674bdff2924e87" name="Part 7 &lt;1&gt;"
+                   uid="M34dvDiJA0qrtckB8">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JWD*:*49a6188af2674bdff2924e87" name="Part 6 &lt;1&gt;"
+                   uid="MTzMR84iZ4wZ3Dmaw">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JHD*:*49a6188af2674bdff2924e87" name="Part 1 &lt;1&gt;"
+                   uid="Mab9KvjPOtuoC77H1">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JMD*:*49a6188af2674bdff2924e87" name="Part 4 &lt;1&gt;"
+                   uid="ML5BJu7a25t+puE3K">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="J8D*:*49a6188af2674bdff2924e87" name="Part 11 &lt;1&gt;"
+                   uid="MWCyXIh6owZgesCMF">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JcD*:*49a6188af2674bdff2924e87" name="Part 8 &lt;1&gt;"
+                   uid="M5KX2VczSFWKbAdpn">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+         <Instance entityUid="JqD*:*49a6188af2674bdff2924e87" name="Part 10 &lt;1&gt;"
+                   uid="MXH2xbaUobb1luWsJ">
+            <Transform>
+               <Rotation>1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 0.000000000 0.000000000 0.000000000 1.000000000 </Rotation>
+               <Translation>0.018614253 0.006453170 0.019989726 </Translation>
+            </Transform>
+         </Instance>
+      </InstanceTree>
+      <Constraints/>
+      <Joints/>
+   </RootAssembly>
+   <Assemblies/>
+   <Parts>
+      <Part name="Part 1" uid="JHD*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 1.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Diffuse a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Specular a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 2" uid="JHH*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 2.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Diffuse a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Specular a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 3" uid="JKD*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 3.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Diffuse a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Specular a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 4" uid="JMD*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 4.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Diffuse a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Specular a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 5" uid="JOD*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 5.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Diffuse a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Specular a="1.000000000" b="0.000000000" g="0.000000000" r="0.000000000"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 6" uid="JWD*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 6.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.917647059" g="0.917647059" r="0.917647059"/>
+            <Diffuse a="1.000000000" b="0.917647059" g="0.917647059" r="0.917647059"/>
+            <Specular a="1.000000000" b="0.917647059" g="0.917647059" r="0.917647059"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 7" uid="JYD*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 7.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.917647059" g="0.917647059" r="0.917647059"/>
+            <Diffuse a="1.000000000" b="0.917647059" g="0.917647059" r="0.917647059"/>
+            <Specular a="1.000000000" b="0.917647059" g="0.917647059" r="0.917647059"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 8" uid="JcD*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 8.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Diffuse a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Specular a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 9" uid="JgD*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 9.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Diffuse a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Specular a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 10" uid="JqD*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 10.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="0.376470588" b="0.498039216" g="0.498039216" r="0.498039216"/>
+            <Diffuse a="0.376470588" b="0.498039216" g="0.498039216" r="0.498039216"/>
+            <Specular a="0.376470588" b="0.498039216" g="0.498039216" r="0.498039216"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 11" uid="J8D*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 11.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Diffuse a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Specular a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+      <Part name="Part 12" uid="J/D*:*49a6188af2674bdff2924e87">
+         <ModelUnits length="centimeter" mass="kilogram"/>
+         <MassProperties>
+            <Mass>0</Mass>
+            <CenterOfMass>0.000000000 0.000000000 0.000000000 </CenterOfMass>
+            <Inertia>0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 0.000000000 </Inertia>
+         </MassProperties>
+         <GeometryFile name="Part 12.step" type="STEP"/>
+         <VisualProperties>
+            <Ambient a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Diffuse a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Specular a="1.000000000" b="0.164705882" g="0.572549020" r="0.909803922"/>
+            <Emissive a="1" b="0" g="0" r="0"/>
+            <Shininess>0.5</Shininess>
+         </VisualProperties>
+      </Part>
+   </Parts>
+</SimscapeMultibodyImportXML>
